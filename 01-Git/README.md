@@ -89,7 +89,7 @@ Git tiene tres estados principales en los que se pueden encontrar tus archivos:
 
 ![Estados](./img/estados.png)
 
-Hay un archivo simple, generalmente contenido en tu directorio de Git, llamado que almacena información acerca de lo que va a ir en tu próxima confirmación, al contenido de este archivo. O al archivo mismo se lo conoce como __staging area__.
+Hay un archivo simple, generalmente contenido en tu directorio de Git, llamado **index**, que almacena información acerca de lo que va a ir en tu próxima confirmación. A menudo, al contenido de este archivo, o al archivo mismo, se lo conoce como __staging area__.
 
 Sabiendo esto, el flujo de trabajo básico en Git sería algo así:
 
