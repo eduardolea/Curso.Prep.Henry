@@ -37,8 +37,8 @@ Esto instalará todas las dependencias necesarias (lo tenés que hacer una sóla
 npm test {nombre del homework}.test.js
 ```
 
-Por ejemplo, para ejecutar los tests del homework 02, ejecutar: `npm test JSII.test.js`
-el del homework 01: `npm test JSI.test.js`
+Por ejemplo, para ejecutar los tests del homework 02, ejecutar: `npm test JSI.test.js`
+el del homework 03: `npm test JSII.test.js`
 y así.
 
 > No todos los homeworks tiene tests, está detallado en la descripción de cada uno.
